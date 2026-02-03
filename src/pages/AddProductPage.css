@@ -1,0 +1,344 @@
+.add-product-page {
+  min-height: 100vh;
+  background-color: var(--bg-light);
+}
+
+/* Page Header */
+.page-header-section {
+  background: linear-gradient(135deg, var(--dark-blue) 0%, #1a252f 100%);
+  padding: 60px 0 40px;
+  color: #fff;
+}
+
+.page-header-section .breadcrumb {
+  background: transparent;
+  padding: 0;
+  margin-bottom: 1rem;
+}
+
+.page-header-section .breadcrumb-item a {
+  color: rgba(255, 255, 255, 0.7);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.page-header-section .breadcrumb-item a:hover {
+  color: var(--gold);
+}
+
+.page-header-section .breadcrumb-item.active {
+  color: var(--gold);
+}
+
+.page-header-section .breadcrumb-item + .breadcrumb-item::before {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.page-title {
+  font-family: var(--font-heading);
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  display: flex;
+  align-items: center;
+}
+
+.page-title svg {
+  color: var(--gold);
+}
+
+.page-subtitle {
+  font-size: 1.1rem;
+  color: rgba(255, 255, 255, 0.7);
+  margin-bottom: 0;
+}
+
+/* Form Section */
+.form-section {
+  padding-top: 40px;
+}
+
+/* Premium Card */
+.premium-card {
+  border: none;
+  border-radius: 16px;
+  box-shadow: var(--shadow-lg);
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.premium-card:hover {
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.12);
+}
+
+.premium-card-header {
+  background: linear-gradient(135deg, var(--dark-blue) 0%, #1a252f 100%);
+  color: #fff;
+  padding: 1.25rem 1.5rem;
+  border-bottom: 3px solid var(--gold);
+}
+
+.premium-card-header h5 {
+  font-family: var(--font-heading);
+  font-weight: 600;
+}
+
+/* Premium Labels */
+.premium-label {
+  font-weight: 600;
+  color: var(--dark-blue);
+  font-size: 0.95rem;
+  margin-bottom: 0.5rem;
+  display: flex;
+  align-items: center;
+}
+
+.premium-label svg {
+  color: var(--gold);
+  font-size: 1rem;
+}
+
+/* Premium Inputs */
+.premium-input {
+  border: 2px solid #e9ecef;
+  border-radius: 10px;
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  background-color: #fff;
+}
+
+.premium-input:focus {
+  border-color: var(--gold);
+  box-shadow: 0 0 0 0.2rem rgba(243, 156, 18, 0.15);
+  background-color: #fff;
+}
+
+.premium-input.is-invalid {
+  border-color: #dc3545;
+}
+
+.premium-input.is-invalid:focus {
+  box-shadow: 0 0 0 0.2rem rgba(220, 53, 69, 0.15);
+}
+
+.premium-input::placeholder {
+  color: #adb5bd;
+}
+
+/* Select Styling */
+.premium-input.form-select {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%23f39c12' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M2 5l6 6 6-6'/%3e%3c/svg%3e");
+  background-size: 16px 12px;
+}
+
+/* Input Group */
+.input-group .premium-input {
+  border-radius: 10px 0 0 10px;
+}
+
+.input-group .input-group-text {
+  background: linear-gradient(135deg, var(--gold) 0%, #e67e22 100%);
+  border: none;
+  color: #fff;
+  font-weight: 600;
+  padding: 0.75rem 1rem;
+  border-radius: 0 10px 10px 0;
+}
+
+/* Textarea */
+textarea.premium-input {
+  resize: vertical;
+  min-height: 120px;
+}
+
+/* Form Text */
+.form-text {
+  font-size: 0.85rem;
+  margin-top: 0.5rem;
+}
+
+/* Image Preview */
+.image-preview-section {
+  margin-top: 1rem;
+}
+
+.image-preview {
+  width: 100%;
+  max-width: 300px;
+  height: 200px;
+  border: 2px dashed #e9ecef;
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f8f9fa;
+  transition: border-color 0.3s ease;
+}
+
+.image-preview:hover {
+  border-color: var(--gold);
+}
+
+.image-preview img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+/* Form Actions */
+.form-actions {
+  margin-top: 2rem;
+  padding-top: 2rem;
+  border-top: 1px solid #e9ecef;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.btn-reset {
+  border-radius: 10px;
+  padding: 0.75rem 1.5rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  transition: all 0.3s ease;
+}
+
+.btn-reset:hover {
+  background-color: #f8f9fa;
+}
+
+.btn-submit {
+  border-radius: 10px;
+  padding: 0.75rem 2rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  min-width: 180px;
+  justify-content: center;
+}
+
+/* Premium Alert */
+.premium-alert {
+  border: none;
+  border-radius: 12px;
+  padding: 1.25rem 1.5rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.premium-alert.alert-success {
+  background: linear-gradient(135deg, #d4edda 0%, #c3e6cb 100%);
+  color: #155724;
+}
+
+.premium-alert.alert-danger {
+  background: linear-gradient(135deg, #f8d7da 0%, #f5c6cb 100%);
+  color: #721c24;
+}
+
+.premium-alert.alert-warning {
+  background: linear-gradient(135deg, #fff3cd 0%, #ffeeba 100%);
+  color: #856404;
+}
+
+.premium-alert .alert-heading {
+  font-family: var(--font-heading);
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  display: flex;
+  align-items: center;
+}
+
+/* Info Card */
+.info-card {
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  border-left: 4px solid var(--gold);
+}
+
+.info-title {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  color: var(--dark-blue);
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+}
+
+.info-title svg {
+  color: var(--gold);
+}
+
+.info-list {
+  margin: 0;
+  padding-left: 1.25rem;
+  color: var(--text-muted);
+}
+
+.info-list li {
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.info-list li:last-child {
+  margin-bottom: 0;
+}
+
+/* Spinner */
+.spinner-border-sm {
+  width: 1rem;
+  height: 1rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .page-header-section {
+    padding: 40px 0 30px;
+  }
+
+  .page-title {
+    font-size: 1.75rem;
+  }
+
+  .form-actions {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .btn-reset,
+  .btn-submit {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .btn-reset {
+    order: 2;
+  }
+
+  .btn-submit {
+    order: 1;
+  }
+}
+
+/* Animation */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.premium-card {
+  animation: fadeInUp 0.5s ease-out;
+}
+
+.info-card {
+  animation: fadeInUp 0.5s ease-out 0.2s both;
+}

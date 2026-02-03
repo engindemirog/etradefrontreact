@@ -1,0 +1,138 @@
+/* Testimonials Section */
+.testimonials-section {
+  background: var(--light-gray);
+}
+
+/* Testimonial Card */
+.testimonial-card {
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  padding: 40px 30px;
+  height: 100%;
+  position: relative;
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition-normal);
+  opacity: 0;
+  animation: fadeInUp 0.6s ease forwards;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-lg);
+}
+
+.testimonial-quote {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  font-size: 5rem;
+  font-family: Georgia, serif;
+  color: var(--gold-color);
+  opacity: 0.2;
+  line-height: 1;
+}
+
+.testimonial-rating {
+  display: flex;
+  gap: 4px;
+  margin-bottom: 20px;
+}
+
+.star-filled {
+  color: var(--gold-color);
+  fill: var(--gold-color);
+  font-size: 1.1rem;
+}
+
+.testimonial-text {
+  font-size: 1rem;
+  color: var(--dark-gray);
+  line-height: 1.8;
+  margin-bottom: 30px;
+  font-style: italic;
+}
+
+.testimonial-author {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding-top: 20px;
+  border-top: 1px solid var(--medium-gray);
+}
+
+.author-avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--gold-color);
+}
+
+.author-name {
+  font-family: var(--font-heading);
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--primary-color);
+  margin-bottom: 4px;
+}
+
+.author-role {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+/* Trust Badges */
+.trust-badges {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  margin-top: 60px;
+  padding-top: 60px;
+  border-top: 1px solid var(--medium-gray);
+}
+
+.trust-badge {
+  text-align: center;
+}
+
+.badge-number {
+  display: block;
+  font-family: var(--font-heading);
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--primary-color);
+  line-height: 1;
+  margin-bottom: 8px;
+}
+
+.badge-label {
+  font-size: 0.9rem;
+  color: var(--dark-gray);
+}
+
+/* Responsive */
+@media (max-width: 991px) {
+  .trust-badges {
+    flex-wrap: wrap;
+    gap: 30px;
+  }
+  
+  .trust-badge {
+    flex: 0 0 calc(50% - 15px);
+  }
+}
+
+@media (max-width: 767px) {
+  .testimonial-card {
+    padding: 30px 24px;
+  }
+  
+  .testimonial-quote {
+    font-size: 4rem;
+    right: 20px;
+  }
+  
+  .badge-number {
+    font-size: 2rem;
+  }
+}
